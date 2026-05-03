@@ -2,8 +2,6 @@
 
 An AI-powered code review tool built with the MERN stack. Paste your code or upload a file and get instant, structured feedback powered by AI.
 
-![Review Page](./screenshots/review.png)
-
 ---
 
 ## ✨ Features
