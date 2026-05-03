@@ -22,17 +22,19 @@ An AI-powered code review tool built with the MERN stack. Paste your code or upl
 ## 🖼️ Screenshots
 
 ### Login Page
-![Login](./screenshots/login.png)
+![Login](./screenshots/login.PNG)
 
 ### Register Page
-![Register](./screenshots/register.png)
+![Register](./screenshots/register.PNG)
 
-### Code Review Page
-![Review](./screenshots/review.png)
+### Code Review Interface
+![Interface](./screenshots/interface.PNG)
 
-### Review History
-![History](./screenshots/history.png)
+### File Upload
+![Upload](./screenshots/upload_file.PNG)
 
+### Working
+![Working](./screenshots/working.PNG)
 ---
 
 ## 🛠️ Tech Stack
